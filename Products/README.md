@@ -7,7 +7,7 @@
 
 
 ## 個人プロダクト一覧
-- nanpure-webapp https://github.com/rSutou/nanpure-webapp\
+- nanpure-webapp https://github.com/rSutou/nanpure-webapp \
   ナンプレの問題と解答の検証を題材として、DBサーバの実装や、通信API設計の例を確認するために作ったwebアプリ。\
   設計のメインテーマは、フロントとサーバサイドの情報の分離、裏テーマとして、AIを活用した開発とDockerによる起動構成の学習を目的としている。そのため、このプロダクトはClaude(Anthropic) のチャット機能を利用している。
 - nanpure-haskell https://github.com/rSutou/nanpure-haskell \
