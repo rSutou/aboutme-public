@@ -7,21 +7,21 @@
 
 
 ## 個人プロダクト一覧
+- nanpure-webapp https://github.com/rSutou/nanpure-webapp\
+  ナンプレの問題と解答の検証を題材として、DBサーバの実装や、通信API設計の例を確認するために作ったwebアプリ。\
+  設計のメインテーマは、フロントとサーバサイドの情報の分離、裏テーマとして、AIを活用した開発とDockerによる起動構成の学習を目的としている。そのため、このプロダクトはClaude(Anthropic) のチャット機能を利用している。
+- nanpure-haskell https://github.com/rSutou/nanpure-haskell \
+    HaskellのBrilloパッケージを利用したナンプレのシミュレータGUIアプリ。
 - Lex_Parse https://github.com/rSutou/lex_parse_by_ocaml \
-    字句解析、構文解析ファンクタの実装。現状は文法定義が膨大になってしまう問題があるが、いくつかのML風の文法例の構文解析、評価ができている。
+    字句解析、構文解析ファンクタの実装。現状は文法定義が膨大になってしまう問題があるが、いくつかのML風の文法例の構文解析、評価ができている。(構文規則の定義順によって結果が変わるバグを確認している)
 - grass_interpreter https://github.com/rSutou/aboutme-public/tree/main/Products/OCaml/grass_interpreter \
-    難解プログラミング言語 Grassのインタプリタを OCaml で実装した。
+    難解プログラミング言語 Grass のインタプリタを OCaml で実装した。
 - PropositionalFormula https://github.com/rSutou/aboutme-public/tree/main/Products/csharp/PropositionalFormula \
     命題論理式を解釈するプログラムを C# で実装した。
 - StatisticNote https://github.com/rSutou/StatisticNote \
     統計学の授業の学習で作成した統計分布と仮説検定を行う Python プログラム。
 - SimpleTimer https://github.com/rSutou/SimpleTimer3 \
     発表->質疑応答->交代->発表... のようにループできるタイマーが必要になったので3時間くらいで作った。Asset/Papers/ に説明用PDFが格納されています
-- nanpure-haskell https://github.com/rSutou/nanpure-haskell \
-    HaskellのBrilloパッケージを利用したナンプレのシミュレータGUIアプリ。
-- nanpure-webapp https://github.com/rSutou/nanpure-webapp\
-  ナンプレの問題と解答の検証を題材として、DBサーバの実装や、通信API設計の例を確認するために作ったwebアプリ。\
-  設計のメインテーマは、フロントとサーバサイドの情報の分離、裏テーマとして、AIを活用した開発とDockerによる起動構成の学習を目的としている。そのため、このプロダクトはClaude(Anthropic) のチャット機能を利用している。
 
 
 ## 共同プロダクト  
